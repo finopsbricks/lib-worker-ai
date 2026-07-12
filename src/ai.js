@@ -59,6 +59,14 @@ function parseAndValidate(text, schema, context_label) {
   return check.data;
 }
 
+/**
+ * @param {object} params
+ * @param {string} params.system - System prompt
+ * @param {string} params.user - User prompt
+ * @param {import('zod').ZodType} params.schema - Zod schema the response must validate against
+ * @param {string} [params.model_id] - OpenRouter model id, defaults to createModel's default
+ * @param {string} [params.context_label] - Label used in error messages on parse/validation failure
+ */
 export async function generateStructured({
   system,
   user,

@@ -1,6 +1,6 @@
 {
   "name": "@fob/lib-worker-ai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "AI/LLM structured generation utilities for process engine workers",
   "type": "module",
   "main": "src/index.js",
