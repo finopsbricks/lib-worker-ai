@@ -61,7 +61,3 @@ const { data } = await generateStructured({
   }),
 });
 ```
-
-## See Also
-
-- FDE Handbook → `step-patterns/capabilities/` for LLM-step usage patterns
